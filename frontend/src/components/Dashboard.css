@@ -1,0 +1,115 @@
+.dashboard {
+    width: 100%;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.btn-back {
+    background: transparent;
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+}
+
+.card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--primary);
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 0.5rem;
+}
+
+/* Risk Card */
+.risk-card {
+    grid-column: 1 / 2;
+    align-items: center;
+    text-align: center;
+}
+
+.score-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 8px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.score-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Summary Card */
+.summary-card {
+    grid-column: 2 / 4;
+}
+
+/* Clauses Card */
+.clauses-card {
+    grid-column: 1 / 3;
+    max-height: 400px;
+}
+
+/* Rewrites Card */
+.rewrites-card {
+    grid-column: 3 / 4;
+    max-height: 400px;
+}
+
+.scroll-area {
+    overflow-y: auto;
+    flex-grow: 1;
+    padding-right: 0.5rem;
+}
+
+.clause-item {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+
+.clause-tag {
+    background: var(--primary);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.rewrite-item {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.original {
+    color: var(--danger);
+    margin-bottom: 0.5rem;
+}
+
+.suggestion {
+    color: var(--success);
+}
